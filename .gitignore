@@ -1,0 +1,13 @@
+# Archivos de trabajo (no los usa el juego)
+*.psd
+*.pdn
+*.fbx
+*.bak
+TEMPLATE.*
+unpacked-*/
+
+# Modelos extra pesados (sacá esta línea si los necesitás en el repo)
+copiloto.kn5
+polotcr.kn5
+texture/
+R5_VW_Polo_evoluzione.kn5
